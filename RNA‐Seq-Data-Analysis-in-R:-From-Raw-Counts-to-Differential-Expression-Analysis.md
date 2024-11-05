@@ -1,3 +1,6 @@
+Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifically looking at differential gene expression analysis using R. RNA sequencing, or RNA-seq, is a powerful technique that allows us to study gene expression at a depth and resolution far beyond what we could achieve before. It has transformed our ability to understand how genes are expressed under various conditions, whether in healthy tissue versus disease, different time points, or across various experimental treatments. Throughout this session, we'll go from raw sequencing counts to identifying differentially expressed genes, covering the essential steps and statistical methods along the way.
+
+The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
 
  
 ## :calendar: Agenda
@@ -17,15 +20,94 @@
 
 ***
 
-## Introduction to RNA-Seq and Differential Expression Analysis
+# :dna: Introduction to RNA-Seq and Differential Expression Analysis
+
+
 ![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
 <span style="font-size: 0.3em;"> Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
+
+RNA sequencing (RNA-seq) is a powerful high-throughput technique that captures a snapshot of the transcriptome by sequencing cDNA from RNA. This allows for quantifying gene expression across conditions, comparing transcript abundance between samples, and identifying differentially expressed genes. RNA-seq is widely preferred over microarrays due to its sensitivity, specificity, and ability to detect novel transcripts.
+
+### Key Aspects of RNA-Seq
+
+- **Technology**: RNA molecules are converted to cDNA and sequenced on platforms like Illumina, producing millions of reads.
+- **Data Structure**:
+  - **Raw Reads**: Short sequence fragments.
+  - **Aligned Reads**: Mapped to a reference genome for quantification.
+  - **Expression Levels**: Transformed into values like CPM (Counts Per Million).
+- **Objectives**:
+  - Gene expression quantification.
+  - Differential expression analysis.
+  - Transcript isoform analysis.
+  - Novel transcript discovery.
+  - RNA modification analysis.
+
+### Steps in RNA-Seq Analysis
+
+1. **Sample Preparation**: RNA extraction, fragmentation, cDNA synthesis, and library preparation.
+2. **Sequencing**: High-throughput sequencing of cDNA libraries.
+3. **Read Alignment**: Mapping reads to a reference genome.
+4. **Quantification**: Counting reads for expression estimation.
+5. **Differential Expression Analysis**: Statistical testing to identify genes with significant expression changes.
+
+### Differential Gene Expression Analysis Workflow
+
+1. **Sequencing (Biochemistry)**
+   - RNA extraction
+   - Library preparation (including mRNA enrichment)
+   - Sequencing
+2. **Bioinformatics**
+   - Processing sequencing reads (alignment)
+   - Estimating gene expression levels
+   - Normalization
+   - Identifying differentially expressed (DE) genes
+
+### Experimental Design Considerations
+
+- **Biological Replicates**: Include multiple replicates per condition to account for variability.
+- **Sequencing Depth**: Ensure sufficient depth for accurate expression capture.
+- **Normalization**: Apply methods to correct for library size and technical biases.
+
+Most RNA-seq experiments aim to identify genes with expression differences across conditions. In downstream analysis, each gene’s expression is tested for changes between conditions, but reliable results require more than one measurement per condition. Gene expression can vary due to multiple factors (e.g., temperature, sex, time of day), not just the experimental condition (e.g., genotype or drug treatment). To isolate expression changes due to the condition of interest, RNA-seq experiments must include:
+
+- **Biological Replicates**: Variability due to individual differences in organisms or cell populations.
+- **Technical Replicates**: Variability due to procedural or instrument-related factors.
+- **Experimental Controls**: Addressing confounding and minimizing bias.
+
+A robust experimental design ensures that observed effects are reproducible and primarily due to the treatment, accounting for variability across similar but distinct samples (Altman and Krzywinski, 2014).
+
+:exclamation: Capturing Variability in RNA-Seq Experiments :exclamation:
+
+Accurately capturing variability is essential for reliable statistical inference in RNA-seq experiments. Without a realistic estimate of variance, statistical tests struggle to detect true gene expression differences. If the sample subset is too limited or unrepresentative, results may only reflect specific instances (e.g., the particular animals used or the lab environment).
+
+An adequate number of replicates is crucial to:
+- **Capture variability**: Reflect the natural breadth of expression variance.
+- **Identify and remove outliers**: Ensure that outliers, if present due to technical or unrelated biological factors, can be removed without significantly impacting the analysis of background variation.
+
+Only samples with valid technical or biological reasons for outlier status should be excluded, ensuring that the results remain representative of the population of interest.
+
+> [!NOTE]
+> Types and Importance of Replicates in RNA-Seq Experiments:
+> - **Technical Replicates**: help account for random noise associated with experimental protocols or equipment variations (Blainey et al., 2014). In RNA->seq, technical replicates involve **repeated library preparations** from the same RNA sample to control for batch effects during library prep (e.g., >reverse transcription and PCR amplification) and **multiplexing across different lanes** on the same flowcell to mitigate lane effects, such as >variations in sample loading or sequencing efficiency.
+>
+>While technical variability in RNA-seq is typically low, using the same protocol and sequencing center minimizes the need for technical replicates >focusing solely on library preparation.
+>
+>- **Biological Replicates**:capture natural biological variation by representing distinct samples, allowing for more accurate estimates of the mean and variance of gene expression (Blainey et al., 2014). Biological replicates should derive from independent cell or tissue growths.
+
+> [!TIP] 
+>Recommended Number of Replicates
+> Most RNA-seq studies use three biological replicates. However, Schurch et al. (2016) suggest:
+> - **At least six replicates** for robust profiling of a condition's transcriptome or for detecting significant gene expression changes.
+> - **Up to twelve replicates** if the aim is to detect a broad range of differentially expressed genes, including those with subtle changes or low expression levels.
+
+> [!IMPORTANT] 
+> The generalizability of RNA-seq findings depends on how well the experiment captures representative samples of the population under study.
 
 
 ***
 
 
-## Reference
+### Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
 - [A Beginner’s Guide to Analysis of RNA Sequencing Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/#:~:text=A%20major%20goal%20of%20RNA,unrelated%20to%20the%20designed%20experiment) Koch CM, Chiu SF, Akbarpour M, Bharat A, Ridge KM, Bartom ET, Winter DR. A Beginner's Guide to Analysis of RNA Sequencing Data. Am J Respir Cell Mol Biol. 2018 Aug;59(2):145-157. doi: 10.1165/rcmb.2017-0430TR. PMID: 29624415; PMCID: PMC6096346.
 - [RNA-seq data science: From raw data to effective interpretation](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.997383/full) Deshpande D, Chhugani K, Chang Y, Karlsberg A, Loeffler C, Zhang J, Muszyńska A, Munteanu V, Yang H, Rotman J, Tao L, Balliu B, Tseng E, Eskin E, Zhao F, Mohammadi P, P Łabaj P, Mangul S. RNA-seq data science: From raw data to effective interpretation. Front Genet. 2023 Mar 13;14:997383. doi: 10.3389/fgene.2023.997383. PMID: 36999049; PMCID: PMC10043755.
