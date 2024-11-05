@@ -1,16 +1,16 @@
 
-
-## Agenda
-1. **Introduction to RNA-Seq and Differential Expression**  
+ 
+## :calendar: Agenda
+1. :dna: **Introduction to RNA-Seq and Differential Expression**  
    Overview of RNA-seq technology, data structure, and objectives.
 
-2. **Data Preprocessing and Normalization**  
+2. :microscope: **Data Preprocessing and Normalization**  
    Steps to preprocess and normalize gene count data.
 
-3. **Differential Expression Analysis**  
+3. :hammer_and_wrench: **Differential Expression Analysis**  
    Perform differential expression analysis with DESeq2.
 
-4. **Results Interpretation and Visualization**  
+4. :bar_chart: **Results Interpretation and Visualization**  
    Practical tips for visualizing and interpreting differential expression results.
 
 
