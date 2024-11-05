@@ -118,6 +118,9 @@ True randomization is essential for reducing unconscious selection bias caused b
 ***
 
 # Quality Control of Raw Sequencing Data
+![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/bio_workflow.jpg?raw=true)
+
+Image source [RNA-Seq intro](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
 
 Quality control (QC) should be conducted at every step of RNA-seq data analysis. Proactive and comprehensive QC helps to better understand your data and ensures appropriate assumptions and parameters are used in downstream analyses. Identifying and correcting flaws early in the process improves the overall analysis.
 
