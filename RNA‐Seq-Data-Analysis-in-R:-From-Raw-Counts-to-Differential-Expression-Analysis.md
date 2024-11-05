@@ -117,7 +117,34 @@ If the list of potential nuisance factors becomes overwhelming, return to step 1
 True randomization is essential for reducing unconscious selection bias caused by factors like animal activity, appearance, or growth patterns of cell lines. It ensures that factors of interest, such as drug treatments or control conditions, are assigned randomly (Honaas et al., 2016). This approach minimizes subtle biases and enhances the reliability of the results.
 ***
 
+# Quality Control of Raw Sequencing Data
 
+Quality control (QC) should be conducted at every step of RNA-seq data analysis. Proactive and comprehensive QC helps to better understand your data and ensures appropriate assumptions and parameters are used in downstream analyses. Identifying and correcting flaws early in the process improves the overall analysis.
+
+### QC Process for Raw Sequencing Data:
+The analysis typically begins with **raw reads** stored in **FASTQ files**. To evaluate the overall quality of sequenced reads, several issues need to be assessed, including:
+
+- **PCR duplicates**
+- **Adapter contamination**
+- **rRNA and tRNA reads**
+- **Unmappable reads** (e.g., from contaminating nucleic acids)
+
+### Tools for Quality Control:
+One widely-used tool for QC is **FASTQC**, a program developed by the Babraham Institute. It evaluates quality scores and sequence composition of reads stored in FASTQ files. FASTQC performs various tests, each flagged as:
+- **Pass**: Indicates good quality.
+- **Warning**: Suggests potential issues, but not necessarily critical.
+- **Fail**: Indicates significant problems with the data.
+
+[FASTQC Tool](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) can be freely downloaded.
+
+While FASTQC identifies problems like PCR duplicates and adapter contamination, **unmappable reads** (from contaminating nucleic acids) often require additional steps. Remember that some sample types may inherently exhibit certain biases, so not all “fail” results in FASTQC necessarily mean the sequencing should be repeated.
+
+### Common FASTQC Tests:
+- **Per Base Sequence Quality**
+- **Per Sequence Quality Scores**
+- **GC Content**
+- **Adapter Content**
+- **Kmer Content**
 ### Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
 - [A Beginner’s Guide to Analysis of RNA Sequencing Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/#:~:text=A%20major%20goal%20of%20RNA,unrelated%20to%20the%20designed%20experiment) Koch CM, Chiu SF, Akbarpour M, Bharat A, Ridge KM, Bartom ET, Winter DR. A Beginner's Guide to Analysis of RNA Sequencing Data. Am J Respir Cell Mol Biol. 2018 Aug;59(2):145-157. doi: 10.1165/rcmb.2017-0430TR. PMID: 29624415; PMCID: PMC6096346.
