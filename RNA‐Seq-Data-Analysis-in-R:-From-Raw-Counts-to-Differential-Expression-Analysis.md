@@ -19,7 +19,7 @@
 
 ## Introduction to RNA-Seq and Differential Expression Analysis
 ![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
-<span style="font-size: 0.7em;"> Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
+<span style="font-size: 0.3em;"> Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
 
 
 ***
