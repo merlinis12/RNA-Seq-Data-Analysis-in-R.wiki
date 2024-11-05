@@ -1,4 +1,4 @@
-# RNA-Seq Data Analysis in R Workshop
+
 
 ## Agenda
 1. **Introduction to RNA-Seq and Differential Expression**  
@@ -17,7 +17,13 @@
 
 ***
 
-### Introduction to RNA-Seq and Differential Expression Analysis
+## Introduction to RNA-Seq and Differential Expression Analysis
+![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
+(Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg))
+
+
+***
+
 
 ## Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
