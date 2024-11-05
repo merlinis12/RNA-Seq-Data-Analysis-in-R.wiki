@@ -103,7 +103,18 @@ Only samples with valid technical or biological reasons for outlier status shoul
 > [!IMPORTANT] 
 > The generalizability of RNA-seq findings depends on how well the experiment captures representative samples of the population under study.
 
+### Avoiding Bias in RNA-Seq Experiments
+A well-planned experiment aims to improve the precision of the results by addressing sources of bias and variability. The following steps should be considered during experimental design:
+Key Steps in Reducing Bias:
+1. **Identify the question of interest**: Clearly define the effect you aim to study.
+2. **Identify possible sources of variability (nuisance factors)**: Recognize and account for factors that could introduce unwanted variation.
+3. **Plan to minimize the effect of nuisance factors**: Design your experiment to reduce the influence of these factors.
+4. **Protect against unknown sources of variation**: Safeguard against unforeseen biases that may emerge during the experiment.
 
+If the list of potential nuisance factors becomes overwhelming, return to step 1 and prioritize them. Conducting a **pilot experiment** may help in refining your experimental design.
+
+### Randomization:
+True randomization is essential for reducing unconscious selection bias caused by factors like animal activity, appearance, or growth patterns of cell lines. It ensures that factors of interest, such as drug treatments or control conditions, are assigned randomly (Honaas et al., 2016). This approach minimizes subtle biases and enhances the reliability of the results.
 ***
 
 
