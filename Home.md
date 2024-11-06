@@ -9,7 +9,7 @@
 
 
 
-## Overview
+### Overview
 RNA-Seq is a widely used method for analyzing gene expression. This workshop focuses on differential expression analysis using R, guiding participants through essential steps from raw count data to identifying differentially expressed genes.
 
 ### Objectives
@@ -18,7 +18,7 @@ RNA-Seq is a widely used method for analyzing gene expression. This workshop foc
 - Identify differentially expressed genes
 - Interpret and visualize results
 
-## Prerequisites
+### Prerequisites
 - Basic knowledge of R and RStudio
 - install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
 
@@ -28,7 +28,7 @@ Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifical
 The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
 
  
-## :calendar: Agenda
+### Agenda
 1. :dna: **Introduction to RNA-Seq and Differential Expression**  
    Overview of RNA-seq technology, data structure, and objectives.
 
@@ -46,7 +46,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
 
 
-# :dna: Introduction to RNA-Seq and Differential Expression Analysis
+## 1. Introduction to RNA-Seq and Differential Expression Analysis
 
 
 ![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
@@ -143,7 +143,7 @@ If the list of potential nuisance factors becomes overwhelming, return to step 1
 True randomization is essential for reducing unconscious selection bias caused by factors like animal activity, appearance, or growth patterns of cell lines. It ensures that factors of interest, such as drug treatments or control conditions, are assigned randomly (Honaas et al., 2016). This approach minimizes subtle biases and enhances the reliability of the results.
 ***
 
-# Quality Control of Raw Sequencing Data
+### Quality Control of Raw Sequencing Data
 ![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/bio_workflow.jpg?raw=true)
 
 Image source [RNA-Seq intro](http://www.bea.ki.se/documents/Intro2RNAseq.pdf) Typical bioinformatics workflow of differential gene expression analysis with commonly used tools (shown in blue). Tools for quality control are marked in orange (with MultiQC allowing the convenient combination of numerous
@@ -152,7 +152,6 @@ QC results). The most commonly used file formats to store the results of each pr
 
 Quality control (QC) should be conducted at every step of RNA-seq data analysis. Proactive and comprehensive QC helps to better understand your data and ensures appropriate assumptions and parameters are used in downstream analyses. Identifying and correcting flaws early in the process improves the overall analysis.
 
-### QC Process for Raw Sequencing Data:
 The analysis typically begins with **raw reads** stored in **FASTQ files**. To evaluate the overall quality of sequenced reads, several issues need to be assessed, including:
 
 - **PCR duplicates**
@@ -186,7 +185,7 @@ While FASTQC identifies problems like PCR duplicates and adapter contamination, 
 There is no really good solution yet! Be careful with your conclusions and if possible, limit your
 analyses to gene-based approaches.
 
-# :microscope: **Data Preprocessing and Normalization** 
+## 2. Data Preprocessing and Normalization 
 Normalizing and Transforming Read Counts
 
 In RNA-seq experiments, the number of sequenced reads mapped to a gene depends on multiple factors:
@@ -201,11 +200,11 @@ To accurately compare gene expression across different conditions, normalization
 ### Common Normalization Methods
 There are various normalization methods that address different aspects of variability. See Table 13 for a detailed comparison of the most commonly used normalization methods.
 
-## 5.1 Normalization for Sequencing Depth Differences
+### Normalization for Sequencing Depth Differences
 
 The **size factor method** in the R package **DESeq** is commonly used to achieve a relatively similar read count distribution across libraries, as shown in Figure 14. This process utilizes the raw read counts from **featureCounts**, which are then read into R and normalized to adjust for differences in sequencing depth.
 
-### 5.1.1 DESeq’s Specialized Data Set Object
+### DESeq’s Specialized Data Set Object
 
 DESeq organizes experiment data in a specialized object called **DESeqDataSet**, an extension of the `SummarizedExperiment` class. This object contains all relevant experimental data in a structured way:
 
@@ -220,9 +219,15 @@ DESeq organizes experiment data in a specialized object called **DESeqDataSet**,
 
 This structured approach in DESeq simplifies the management and normalization of RNA-seq data, allowing for efficient and accurate downstream analysis.
 
+## 3.Differential Expression Analysis  
+   Perform differential expression analysis with DESeq2.
+
+## 4. Results Interpretation and Visualization  
+   Practical tips for visualizing and interpreting differential expression results.
+
 
 ***
-### Reference
+# Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
 - [A Beginner’s Guide to Analysis of RNA Sequencing Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/#:~:text=A%20major%20goal%20of%20RNA,unrelated%20to%20the%20designed%20experiment) Koch CM, Chiu SF, Akbarpour M, Bharat A, Ridge KM, Bartom ET, Winter DR. A Beginner's Guide to Analysis of RNA Sequencing Data. Am J Respir Cell Mol Biol. 2018 Aug;59(2):145-157. doi: 10.1165/rcmb.2017-0430TR. PMID: 29624415; PMCID: PMC6096346.
 - [RNA-seq data science: From raw data to effective interpretation](https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2023.997383/full) Deshpande D, Chhugani K, Chang Y, Karlsberg A, Loeffler C, Zhang J, Muszyńska A, Munteanu V, Yang H, Rotman J, Tao L, Balliu B, Tseng E, Eskin E, Zhao F, Mohammadi P, P Łabaj P, Mangul S. RNA-seq data science: From raw data to effective interpretation. Front Genet. 2023 Mar 13;14:997383. doi: 10.3389/fgene.2023.997383. PMID: 36999049; PMCID: PMC10043755.
@@ -230,7 +235,7 @@ This structured approach in DESeq simplifies the management and normalization of
 RNA-seq](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
 - [Standards, Guidelines and Best Practices for RNA-Seq](https://genome.ucsc.edu/ENCODE/protocols/dataStandards/ENCODE_RNAseq_Standards_V1.0.pdf)
 
-## Resources
+# Resources
 - [limma package](https://bioconductor.org/packages/release/bioc/html/limma.html)
 - [fgsea package for downstream analysis](https://bioconductor.org/packages/release/bioc/html/fgsea.html)
 - Example data: *(Provide a link to the demo dataset here)*
