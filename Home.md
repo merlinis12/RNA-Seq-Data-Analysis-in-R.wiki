@@ -52,9 +52,10 @@ RNA-seq](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
 - [Standards, Guidelines and Best Practices for RNA-Seq](https://genome.ucsc.edu/ENCODE/protocols/dataStandards/ENCODE_RNAseq_Standards_V1.0.pdf)
 
 # Resources
+- [DESeq2 package](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 - [limma package](https://bioconductor.org/packages/release/bioc/html/limma.html)
+- [edgeR package](https://bioconductor.org/packages/release/bioc/html/edgeR.html)
 - [fgsea package for downstream analysis](https://bioconductor.org/packages/release/bioc/html/fgsea.html)
-- Example data: *(Provide a link to the demo dataset here)*
 
 
 
