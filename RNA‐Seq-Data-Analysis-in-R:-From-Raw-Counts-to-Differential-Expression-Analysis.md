@@ -138,7 +138,7 @@ One widely-used tool for QC is **FASTQC**, a program developed by the Babraham I
 - **Warning**: Suggests potential issues, but not necessarily critical.
 - **Fail**: Indicates significant problems with the data.
 
-[FASTQC Tool](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) can be freely downloaded.
+[FASTQC Tool](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) can be freely downloaded.--> MICHELE&CARLOS workshop
 
 While FASTQC identifies problems like PCR duplicates and adapter contamination, **unmappable reads** (from contaminating nucleic acids) often require additional steps. Remember that some sample types may inherently exhibit certain biases, so not all “fail” results in FASTQC necessarily mean the sequencing should be repeated.
 
