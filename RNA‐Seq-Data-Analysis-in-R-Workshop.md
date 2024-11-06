@@ -1,14 +1,14 @@
-# RNA-Seq Data Analysis in R Workshop
 
 ![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/img_cover.jpg?raw=true)
 
-**Date:** November 12th  
-**Instructor:** [Simona Merlini](https://merlinis12.github.io/merlinisimona.github.io/)  
-**Level:** Basic/Intermediate  
-**Requirements:** R, RStudio ([download link](https://rstudio-education.github.io/hopr/starting.html))  
+> [!IMPORTANT]
+> **Date:** November 12th  
+> **Instructor:** [Simona Merlini](https://merlinis12.github.io/merlinisimona.github.io/)  
+> **Level:** Basic/Intermediate  
+> **Requirements:** R, RStudio ([download link](https://rstudio-education.github.io/hopr/starting.html))  
 
 
-
+***
 ### Overview
 RNA-Seq is a widely used method for analyzing gene expression. This workshop focuses on differential expression analysis using R, guiding participants through essential steps from raw count data to identifying differentially expressed genes.
 
@@ -22,7 +22,7 @@ RNA-Seq is a widely used method for analyzing gene expression. This workshop foc
 - Basic knowledge of R and RStudio
 - install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
 
-
+***
 Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifically looking at differential gene expression analysis using R. RNA sequencing, or RNA-seq, is a powerful technique that allows us to study gene expression at a depth and resolution far beyond what we could achieve before. It has transformed our ability to understand how genes are expressed under various conditions, whether in healthy tissue versus disease, different time points, or across various experimental treatments. Throughout this session, we'll go from raw sequencing counts to identifying differentially expressed genes, covering the essential steps and statistical methods along the way.
 
 The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
@@ -46,7 +46,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
 
 
-## 1. Introduction to RNA-Seq and Differential Expression Analysis
+# 1. Introduction to RNA-Seq and Differential Expression Analysis
 
 
 ![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
@@ -54,7 +54,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
 RNA sequencing (RNA-seq) is a powerful high-throughput technique that captures a snapshot of the transcriptome by sequencing cDNA from RNA. This allows for quantifying gene expression across conditions, comparing transcript abundance between samples, and identifying differentially expressed genes. RNA-seq is widely preferred over microarrays due to its sensitivity, specificity, and ability to detect novel transcripts.
 
-### Key Aspects of RNA-Seq
+## Key Aspects of RNA-Seq
 
 - **Technology**: RNA molecules are converted to cDNA and sequenced on platforms like Illumina, producing millions of reads.
 - **Data Structure**:
@@ -68,7 +68,7 @@ RNA sequencing (RNA-seq) is a powerful high-throughput technique that captures a
   - Novel transcript discovery.
   - RNA modification analysis.
 
-### Steps in RNA-Seq Analysis
+## Steps in RNA-Seq Analysis
 
 1. **Sample Preparation**: RNA extraction, fragmentation, cDNA synthesis, and library preparation.
 2. **Sequencing**: High-throughput sequencing of cDNA libraries.
@@ -76,7 +76,7 @@ RNA sequencing (RNA-seq) is a powerful high-throughput technique that captures a
 4. **Quantification**: Counting reads for expression estimation.
 5. **Differential Expression Analysis**: Statistical testing to identify genes with significant expression changes.
 
-### Differential Gene Expression Analysis Workflow
+## Differential Gene Expression Analysis Workflow
 
 1. **Sequencing (Biochemistry)**
    - RNA extraction
@@ -88,7 +88,7 @@ RNA sequencing (RNA-seq) is a powerful high-throughput technique that captures a
    - Normalization
    - Identifying differentially expressed (DE) genes
 
-### Experimental Design Considerations
+## Experimental Design Considerations
 
 - **Biological Replicates**: Include multiple replicates per condition to account for variability.
 - **Sequencing Depth**: Ensure sufficient depth for accurate expression capture.
@@ -102,9 +102,9 @@ Most RNA-seq experiments aim to identify genes with expression differences acros
 
 A robust experimental design ensures that observed effects are reproducible and primarily due to the treatment, accounting for variability across similar but distinct samples (Altman and Krzywinski, 2014).
 
-:exclamation: Capturing Variability in RNA-Seq Experiments :exclamation:
-
-Accurately capturing variability is essential for reliable statistical inference in RNA-seq experiments. Without a realistic estimate of variance, statistical tests struggle to detect true gene expression differences. If the sample subset is too limited or unrepresentative, results may only reflect specific instances (e.g., the particular animals used or the lab environment).
+> [!WARNING] 
+> Capturing Variability in RNA-Seq Experiments
+> Accurately capturing variability is essential for reliable statistical inference in RNA-seq experiments. Without a realistic estimate of variance, >statistical tests struggle to detect true gene expression differences. If the sample subset is too limited or unrepresentative, results may only reflect > specific instances (e.g., the particular animals used or the lab environment).
 
 An adequate number of replicates is crucial to:
 - **Capture variability**: Reflect the natural breadth of expression variance.
@@ -129,7 +129,7 @@ Only samples with valid technical or biological reasons for outlier status shoul
 > [!IMPORTANT] 
 > The generalizability of RNA-seq findings depends on how well the experiment captures representative samples of the population under study.
 
-### Avoiding Bias in RNA-Seq Experiments
+## Avoiding Bias in RNA-Seq Experiments
 A well-planned experiment aims to improve the precision of the results by addressing sources of bias and variability. The following steps should be considered during experimental design:
 Key Steps in Reducing Bias:
 1. **Identify the question of interest**: Clearly define the effect you aim to study.
@@ -139,11 +139,11 @@ Key Steps in Reducing Bias:
 
 If the list of potential nuisance factors becomes overwhelming, return to step 1 and prioritize them. Conducting a **pilot experiment** may help in refining your experimental design.
 
-### Randomization:
+## Randomization:
 True randomization is essential for reducing unconscious selection bias caused by factors like animal activity, appearance, or growth patterns of cell lines. It ensures that factors of interest, such as drug treatments or control conditions, are assigned randomly (Honaas et al., 2016). This approach minimizes subtle biases and enhances the reliability of the results.
 ***
 
-### Quality Control of Raw Sequencing Data
+## Quality Control of Raw Sequencing Data
 ![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/bio_workflow.jpg?raw=true)
 
 Image source [RNA-Seq intro](http://www.bea.ki.se/documents/Intro2RNAseq.pdf) Typical bioinformatics workflow of differential gene expression analysis with commonly used tools (shown in blue). Tools for quality control are marked in orange (with MultiQC allowing the convenient combination of numerous
@@ -159,7 +159,7 @@ The analysis typically begins with **raw reads** stored in **FASTQ files**. To e
 - **rRNA and tRNA reads**
 - **Unmappable reads** (e.g., from contaminating nucleic acids)
 
-### Tools for Quality Control:
+## Tools for Quality Control:
 One widely-used tool for QC is **FASTQC**, a program developed by the Babraham Institute. It evaluates quality scores and sequence composition of reads stored in FASTQ files. FASTQC performs various tests, each flagged as:
 - **Pass**: Indicates good quality.
 - **Warning**: Suggests potential issues, but not necessarily critical.
@@ -169,23 +169,23 @@ One widely-used tool for QC is **FASTQC**, a program developed by the Babraham I
 
 While FASTQC identifies problems like PCR duplicates and adapter contamination, **unmappable reads** (from contaminating nucleic acids) often require additional steps. Remember that some sample types may inherently exhibit certain biases, so not all “fail” results in FASTQC necessarily mean the sequencing should be repeated.
 
-### Common FASTQC Tests:
+## Common FASTQC Tests:
 - **Per Base Sequence Quality**
 - **Per Sequence Quality Scores**
 - **GC Content**
 - **Adapter Content**
 - **Kmer Content**
 
-### Read Alignment --> Michele&Carlos workshop
+## Read Alignment --> Michele&Carlos workshop
 
-### Read Quantification--> Michele&Carlos workshop --> The main caveats of assigning reads to transcripts are:
+## Read Quantification--> Michele&Carlos workshop --> The main caveats of assigning reads to transcripts are:
 - inconsistent annotation of transcripts
 - multiple isoforms of widely differing lengths
 - anti-sense/overlapping transcripts of different genes
 There is no really good solution yet! Be careful with your conclusions and if possible, limit your
 analyses to gene-based approaches.
 
-## 2. Data Preprocessing and Normalization 
+# 2. Data Preprocessing and Normalization 
 Normalizing and Transforming Read Counts
 
 In RNA-seq experiments, the number of sequenced reads mapped to a gene depends on multiple factors:
@@ -197,14 +197,14 @@ In RNA-seq experiments, the number of sequenced reads mapped to a gene depends o
 
 To accurately compare gene expression across different conditions, normalization is essential to account for the variability in read counts. This variability arises from differences in total RNA content, library complexity, and contamination. **Normalization** aims to remove systematic effects not associated with the biological differences of interest.
 
-### Common Normalization Methods
+## Common Normalization Methods
 There are various normalization methods that address different aspects of variability. See Table 13 for a detailed comparison of the most commonly used normalization methods.
 
-### Normalization for Sequencing Depth Differences
+## Normalization for Sequencing Depth Differences
 
 The **size factor method** in the R package **DESeq** is commonly used to achieve a relatively similar read count distribution across libraries, as shown in Figure 14. This process utilizes the raw read counts from **featureCounts**, which are then read into R and normalized to adjust for differences in sequencing depth.
 
-### DESeq’s Specialized Data Set Object
+## DESeq’s Specialized Data Set Object
 
 DESeq organizes experiment data in a specialized object called **DESeqDataSet**, an extension of the `SummarizedExperiment` class. This object contains all relevant experimental data in a structured way:
 
@@ -212,17 +212,17 @@ DESeq organizes experiment data in a specialized object called **DESeqDataSet**,
 - **rowRanges**: Stores details about each gene, such as chromosome, start and end positions, strand, and gene ID.
 - **assay**: Contains a matrix of values for each gene and sample. In DESeq, this typically represents `countData`.
 
-#### Example Workflow:
+## Example Workflow:
 1. Import raw read counts from `featureCounts`.
 2. Load counts into R as a **DESeqDataSet** object.
 3. Apply the **size factor normalization** to adjust for sequencing depth differences.
 
 This structured approach in DESeq simplifies the management and normalization of RNA-seq data, allowing for efficient and accurate downstream analysis.
 
-## 3.Differential Expression Analysis  
+# 3.Differential Expression Analysis  
    Perform differential expression analysis with DESeq2.
 
-## 4. Results Interpretation and Visualization  
+# 4. Results Interpretation and Visualization  
    Practical tips for visualizing and interpreting differential expression results.
 
 
