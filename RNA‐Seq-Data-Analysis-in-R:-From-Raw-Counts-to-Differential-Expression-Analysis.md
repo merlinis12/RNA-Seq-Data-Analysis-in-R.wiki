@@ -120,7 +120,9 @@ True randomization is essential for reducing unconscious selection bias caused b
 # Quality Control of Raw Sequencing Data
 ![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/bio_workflow.jpg?raw=true)
 
-Image source [RNA-Seq intro](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
+Image source [RNA-Seq intro](http://www.bea.ki.se/documents/Intro2RNAseq.pdf) Typical bioinformatics workflow of differential gene expression analysis with commonly used tools (shown in blue). Tools for quality control are marked in orange (with MultiQC allowing the convenient combination of numerous
+QC results). The most commonly used file formats to store the results of each processing step are indicated in gray.
+
 
 Quality control (QC) should be conducted at every step of RNA-seq data analysis. Proactive and comprehensive QC helps to better understand your data and ensures appropriate assumptions and parameters are used in downstream analyses. Identifying and correcting flaws early in the process improves the overall analysis.
 
@@ -148,6 +150,10 @@ While FASTQC identifies problems like PCR duplicates and adapter contamination, 
 - **GC Content**
 - **Adapter Content**
 - **Kmer Content**
+
+### Read Alignment --> Michele&Carlos workshop
+
+***
 ### Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
 - [A Beginner’s Guide to Analysis of RNA Sequencing Data](https://pmc.ncbi.nlm.nih.gov/articles/PMC6096346/#:~:text=A%20major%20goal%20of%20RNA,unrelated%20to%20the%20designed%20experiment) Koch CM, Chiu SF, Akbarpour M, Bharat A, Ridge KM, Bartom ET, Winter DR. A Beginner's Guide to Analysis of RNA Sequencing Data. Am J Respir Cell Mol Biol. 2018 Aug;59(2):145-157. doi: 10.1165/rcmb.2017-0430TR. PMID: 29624415; PMCID: PMC6096346.
