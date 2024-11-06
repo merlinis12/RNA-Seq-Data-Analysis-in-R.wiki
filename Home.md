@@ -29,16 +29,16 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
  
 ### Agenda
-1. :dna: **Introduction to RNA-Seq and Differential Expression**[Material](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.-Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
+1. :dna: [**Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.-Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
    Overview of RNA-seq technology, data structure, and objectives.
 
-2. :microscope: **Data Preprocessing and Normalization**[Material](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/2.-Data-Preprocessing-and-Normalization)  
-   Steps to preprocess and normalize gene count data.
+2. :microscope: [**Data Preprocessing and Normalization**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/2.-Data-Preprocessing-and-Normalization)
+Steps to preprocess and normalize gene count data.
 
-3. :hammer_and_wrench: **Differential Expression Analysis**[Material](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/3.Differential-Expression-Analysis) 
-   Perform differential expression analysis with DESeq2.
+3. :hammer_and_wrench: [**Differential Expression Analysis**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/3.Differential-Expression-Analysis)
+Perform differential expression analysis with DESeq2.
 
-4. :bar_chart: **Results Interpretation and Visualization**[Material](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/4.-Results-Interpretation-and-Visualization)  
+4. :bar_chart: [**Results Interpretation and Visualization**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/4.-Results-Interpretation-and-Visualization)  
    Practical tips for visualizing and interpreting differential expression results.
 
 
