@@ -33,10 +33,10 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
    Overview of RNA-seq technology, data structure, and objectives.
 
 2. :microscope: [**Data Preprocessing and Normalization**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/2.-Data-Preprocessing-and-Normalization)
-Steps to preprocess and normalize gene count data.
+   Steps to preprocess and normalize gene count data.
 
 3. :hammer_and_wrench: [**Differential Expression Analysis**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/3.Differential-Expression-Analysis)
-Perform differential expression analysis with DESeq2.
+   Perform differential expression analysis with DESeq2.
 
 4. :bar_chart: [**Results Interpretation and Visualization**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/4.-Results-Interpretation-and-Visualization)  
    Practical tips for visualizing and interpreting differential expression results.
