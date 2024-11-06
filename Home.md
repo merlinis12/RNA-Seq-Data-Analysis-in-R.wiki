@@ -179,6 +179,48 @@ While FASTQC identifies problems like PCR duplicates and adapter contamination, 
 
 ### Read Alignment --> Michele&Carlos workshop
 
+### Read Quantification--> Michele&Carlos workshop --> The main caveats of assigning reads to transcripts are:
+- inconsistent annotation of transcripts
+- multiple isoforms of widely differing lengths
+- anti-sense/overlapping transcripts of different genes
+There is no really good solution yet! Be careful with your conclusions and if possible, limit your
+analyses to gene-based approaches.
+
+# :microscope: **Data Preprocessing and Normalization** 
+Normalizing and Transforming Read Counts
+
+In RNA-seq experiments, the number of sequenced reads mapped to a gene depends on multiple factors:
+
+- The gene's own expression level
+- The gene's length
+- The sequencing depth
+- The expression of all other genes within the sample
+
+To accurately compare gene expression across different conditions, normalization is essential to account for the variability in read counts. This variability arises from differences in total RNA content, library complexity, and contamination. **Normalization** aims to remove systematic effects not associated with the biological differences of interest.
+
+### Common Normalization Methods
+There are various normalization methods that address different aspects of variability. See Table 13 for a detailed comparison of the most commonly used normalization methods.
+
+## 5.1 Normalization for Sequencing Depth Differences
+
+The **size factor method** in the R package **DESeq** is commonly used to achieve a relatively similar read count distribution across libraries, as shown in Figure 14. This process utilizes the raw read counts from **featureCounts**, which are then read into R and normalized to adjust for differences in sequencing depth.
+
+### 5.1.1 DESeq’s Specialized Data Set Object
+
+DESeq organizes experiment data in a specialized object called **DESeqDataSet**, an extension of the `SummarizedExperiment` class. This object contains all relevant experimental data in a structured way:
+
+- **colData**: A `data.frame` holding information about each sample, such as experimental conditions, sequencing type, and date. The `row.names` in `colData` should correspond to unique sample names.
+- **rowRanges**: Stores details about each gene, such as chromosome, start and end positions, strand, and gene ID.
+- **assay**: Contains a matrix of values for each gene and sample. In DESeq, this typically represents `countData`.
+
+#### Example Workflow:
+1. Import raw read counts from `featureCounts`.
+2. Load counts into R as a **DESeqDataSet** object.
+3. Apply the **size factor normalization** to adjust for sequencing depth differences.
+
+This structured approach in DESeq simplifies the management and normalization of RNA-seq data, allowing for efficient and accurate downstream analysis.
+
+
 ***
 ### Reference
 - [RNA Sequencing and Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4863231/#:~:text=RNA%20sequencing%20(RNA%2DSeq),Crick%201958;%20Crick%201970) Kukurba KR, Montgomery SB. RNA Sequencing and Analysis. Cold Spring Harb Protoc. 2015 Apr 13;2015(11):951-69. doi: 10.1101/pdb.top084970. PMID: 25870306; PMCID: PMC4863231.
