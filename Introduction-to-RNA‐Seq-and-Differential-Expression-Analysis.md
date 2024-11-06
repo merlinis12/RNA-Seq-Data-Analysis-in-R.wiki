@@ -1,9 +1,5 @@
 
 
-
-
-***
-
 # :dna: Introduction to RNA-Seq and Differential Expression Analysis
 
 
