@@ -28,7 +28,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
  
 ### Agenda
-1. :dna: **Introduction to RNA-Seq and Differential Expression**  
+1. [:dna: **Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.-Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
    Overview of RNA-seq technology, data structure, and objectives.
 
 2. :microscope: **Data Preprocessing and Normalization**  
