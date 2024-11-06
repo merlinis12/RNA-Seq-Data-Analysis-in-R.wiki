@@ -23,18 +23,27 @@ RNA-Seq is a widely used method for analyzing gene expression. This workshop foc
 - install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
 
 
-## Agenda
-1. **Introduction to RNA-Seq and Differential Expression**  
+Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifically looking at differential gene expression analysis using R. RNA sequencing, or RNA-seq, is a powerful technique that allows us to study gene expression at a depth and resolution far beyond what we could achieve before. It has transformed our ability to understand how genes are expressed under various conditions, whether in healthy tissue versus disease, different time points, or across various experimental treatments. Throughout this session, we'll go from raw sequencing counts to identifying differentially expressed genes, covering the essential steps and statistical methods along the way.
+
+The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
+
+ 
+## :calendar: Agenda
+1. :dna: **Introduction to RNA-Seq and Differential Expression**  
    Overview of RNA-seq technology, data structure, and objectives.
 
-2. **Data Preprocessing and Normalization**  
+2. :microscope: **Data Preprocessing and Normalization**  
    Steps to preprocess and normalize gene count data.
 
-3. **Differential Expression Analysis**  
+3. :hammer_and_wrench: **Differential Expression Analysis**  
    Perform differential expression analysis with DESeq2.
 
-4. **Results Interpretation and Visualization**  
+4. :bar_chart: **Results Interpretation and Visualization**  
    Practical tips for visualizing and interpreting differential expression results.
+
+
+***
+
 
 ## Resources
 - [limma package](https://bioconductor.org/packages/release/bioc/html/limma.html)
