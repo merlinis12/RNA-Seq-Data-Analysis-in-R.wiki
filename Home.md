@@ -5,6 +5,8 @@
 **Level:** Basic/Intermediate  
 **Requirements:** R, RStudio ([download link](https://rstudio-education.github.io/hopr/starting.html))  
 
+![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/cover_image.jpg?raw=true)
+
 ## Overview
 RNA-Seq is a widely used method for analyzing gene expression. This workshop focuses on differential expression analysis using R, guiding participants through essential steps from raw count data to identifying differentially expressed genes.
 
