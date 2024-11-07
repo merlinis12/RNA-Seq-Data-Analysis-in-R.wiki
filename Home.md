@@ -50,6 +50,11 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 - [Introduction to differential gene expression analysis using
 RNA-seq](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
 - [Standards, Guidelines and Best Practices for RNA-Seq](https://genome.ucsc.edu/ENCODE/protocols/dataStandards/ENCODE_RNAseq_Standards_V1.0.pdf)
+- [RNA-seq Data Analysis Workshop](https://bioconnector.github.io/workshops/r-rnaseq-airway.html#transformation)
+- [Fundamentals of Data Visualization](https://github.com/ua-datalab/Bioinformatics/wiki/Fundamentals-of-Data-Visualization)
+- [Analyzing RNA-seq Data with DESeq2](https://bioconductor.org/packages/devel/bioc/vignettes/DESeq2/inst/doc/DESeq2.html)
+- [RNA-seq and Differential Expression Analysis Using DESeq2](https://github.com/ua-datalab/Bioinformatics/wiki/Differential-Expression-Analysis)
+- [Single-cell RNA-seq Analysis Tutorial](https://www.sc-best-practices.org/introduction/prior_art.html)
 
 # Resources
 - [DESeq2 package](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
