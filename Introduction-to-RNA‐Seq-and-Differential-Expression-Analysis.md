@@ -21,17 +21,11 @@ Because of its versatility, RNA-Seq is valuable for studying diverse biological 
 RNA sequencing (RNA-seq) involves converting RNA molecules into complementary DNA (cDNA) and sequencing them, often using high-throughput platforms like Illumina. This process generates millions of short sequence fragments, or reads, that can be aligned to a reference genome and quantified to analyze gene expression.
 
 **RNA-Seq Analysis Workflow**
-- **1. Sample Preparation**: Extract RNA, fragment it, synthesize cDNA, and prepare a library for sequencing.
-- **2. Sequencing**:High-throughput sequencing of cDNA libraries yields raw read data. Find out more about quality control [here](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq).
-- **3. Read Alignment**: Map reads to a reference genome for accurate quantification. Discover how to do sequence alignment [here](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq#sequence-alignment-tools).
-- **4. Quantification**: Count mapped reads to estimate gene expression levels.
+- **1. Sample Preparation**: Extract RNA, fragment it, synthesize cDNA, and prepare a library for sequencing. More about [RNA-Seq experimental design](http://www.bea.ki.se/documents/Intro2RNAseq.pdf).
+- **2. Sequencing**:High-throughput sequencing of cDNA libraries yields raw read data. Find out more about [quality control](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq).
+- **3. Read Alignment**: Map reads to a reference genome for accurate quantification. Discover how to do [sequence alignment](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq#sequence-alignment-tools).
+- **4. Quantification**: Count mapped reads to estimate gene expression levels. [Counting reads](https://github.com/ua-datalab/Bioinformatics/wiki/Differential-Expression-Analysis#counting-reads-in-features).
 - **5. Differential Expression Analysis**: Use statistical methods to detect significant expression differences between conditions.
-
-> [!IMPORTANT]
->  RNA-Seq is used not only to identify genes with expression changes across conditions.
->- **Transcript Isoform Analysis**: Study different transcript variants.
->- **Novel Transcript Discovery**: Identify previously unannotated transcripts.
->- **RNA Modification Analysis**: Explore chemical modifications on RNA molecules.
 
 
 > [!NOTE]
@@ -73,3 +67,59 @@ The read counts matrix serves as the foundation for DGE analysis, as it quantifi
 3. **Quality Control**: Before proceeding to analysis, it's essential to verify the accuracy of read counts through quality checks to avoid biases or artifacts.
 
 RNA-Seq data and DGE analysis offer a powerful toolkit for exploring gene expression patterns across conditions. In the sections that follow, we will dive deeper into the processes and best practices for performing DGE analysis using popular tools like limma, DESeq2, and edgeR.
+
+---
+
+# Experimental Design Considerations
+
+Proper experimental design is critical to ensure accurate and meaningful RNA-seq results.
+
+**Biological Replicates**: Include replicates to capture natural variation across individuals or cell populations.
+
+**Sequencing Depth**: Ensure sufficient depth to accurately detect low-expression genes and capture true biological differences.
+
+**Normalization**: Apply normalization to correct for technical biases, including library size differences, and maintain comparability across samples.
+
+**Avoiding Bias**:  
+  - **Biological Replicates**: Capture natural variability and improve the statistical power of the analysis.
+  - **Technical Replicates**: Control for technical noise during library prep and sequencing.
+  - **Experimental Controls**: Help isolate the effects of experimental conditions and reduce confounding factors.
+
+To accurately detect changes in gene expression due to experimental treatments, RNA-seq requires both **biological and technical replicates**. Biological replicates, representing distinct samples, capture natural biological variation, while technical replicates, produced from the same RNA sample, control for experimental noise.
+
+**Reference for Experimental Design Best Practices**: [Altman and Krzywinski, 2014](https://www.nature.com/articles/nmeth.3178).
+
+---
+
+# Key Steps for Reducing Bias in RNA-Seq Experiments
+
+**1. Identify Research Objectives**: Define the biological question driving the study.
+
+**2. Recognize Potential Nuisance Factors**: Consider environmental, technical, or biological factors that may introduce unwanted variability.
+
+**3. Design to Minimize Bias**: Structure experiments to limit the impact of nuisance factors on gene expression measurements.
+
+**4. Use Randomization**: True randomization minimizes selection bias and ensures equal treatment of all samples.
+
+Carefully planning these steps will help ensure that the RNA-seq data reflect true biological changes rather than artifacts from experimental setup or analysis.
+
+---
+
+# Recommended Number of Replicates
+
+For reliable results, a general recommendation is:
+- **Three biological replicates** for basic differential expression studies.
+- **Six replicates** to capture a comprehensive profile of a condition's transcriptome.
+- **Up to twelve replicates** for detecting subtle gene expression changes, especially for low-expression genes.
+
+**Reference for Replicate Guidelines**: [Schurch et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010175/).
+
+---
+
+# Capturing Variability in RNA-Seq Experiments
+
+Adequate replication helps capture expression variability and identify outliers. Replicates ensure that observed gene expression changes are representative and not specific to a particular sample or experimental condition. Outliers should only be removed if valid technical or biological reasons justify their exclusion.
+
+For a more detailed overview of best practices in RNA-Seq experimental design, see [Blainey et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24505364/).
+
+---
