@@ -46,7 +46,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 >- This is **not** a statistics course.
 >- This is **not** a comprehensive RNA-seq theory/practice course. See [Resources](#resources) for more background.
 >- This workshop **does not** cover upstream pre-processing. 
->- Our starting point is a count matrix: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
+>- Our starting point is a **read count matrix**: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
 ### Agenda
 1. :dna: [**Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
    Overview of RNA-seq technology, data structure, and objectives.
