@@ -3,10 +3,6 @@
 
 **RNA sequencing (RNA-Seq)** is a high-throughput sequencing technique that captures a snapshot of gene expression by reading and quantifying mRNA molecules present in a sample. By sequencing the RNA content of cells or tissues, we can determine which genes are active and at what levels. RNA-Seq provides a global view of transcriptional activity, allowing us to measure gene expression comprehensively across the genome.
 
-![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
-<span style="font-size: 0.3em;"> Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
-
-
 ## Why Use RNA-Seq?
 
 RNA-Seq is widely used in research for several reasons:
@@ -17,28 +13,36 @@ RNA-Seq is widely used in research for several reasons:
 
 Because of its versatility, RNA-Seq is valuable for studying diverse biological questions, from understanding disease mechanisms to identifying potential therapeutic targets.
 
-## Single-Cell vs. Bulk (Multi-Cell) RNA-Seq
+## RNA-Seq Technology (in brief)
 
-### Bulk RNA-Seq
-Bulk RNA-Seq, sometimes referred to as multi-cell RNA-Seq, captures the **average gene expression** across a population of cells. In this method, RNA is extracted from a pooled sample of thousands to millions of cells. 
+![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
+<span style="font-size: 0.3em;"> Image source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
 
-- **Advantages**: Bulk RNA-Seq is cost-effective, provides robust gene expression data for whole tissues or cell populations, and is suitable for many applications where individual cell heterogeneity is not the primary focus.
-- **Limitations**: Because it averages the gene expression across many cells, bulk RNA-Seq masks variations in gene expression between individual cells, making it less effective for studying cellular diversity within complex tissues.
+RNA sequencing (RNA-seq) involves converting RNA molecules into complementary DNA (cDNA) and sequencing them, often using high-throughput platforms like Illumina. This process generates millions of short sequence fragments, or reads, that can be aligned to a reference genome and quantified to analyze gene expression.
 
-### Single-Cell RNA-Seq
-Single-cell RNA-Seq (scRNA-Seq) measures gene expression at the **individual cell level**, allowing researchers to identify heterogeneity in gene expression among different cells within the same tissue or population. This approach is particularly valuable for uncovering rare cell types, tracking developmental trajectories, and exploring cell-specific responses to stimuli.
+**RNA-Seq Analysis Workflow**
+- **1. Sample Preparation**: Extract RNA, fragment it, synthesize cDNA, and prepare a library for sequencing.
+- **2. Sequencing**:High-throughput sequencing of cDNA libraries yields raw read data. Find out more about quality control [here](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq).
+- **3. Read Alignment**: Map reads to a reference genome for accurate quantification. Discover how to do sequence alignment [here](https://github.com/ua-datalab/Bioinformatics/wiki/CLI-Tools-for-DNA-and-RNA%E2%80%90seq#sequence-alignment-tools).
+- **4. Quantification**: Count mapped reads to estimate gene expression levels.
+- **5. Differential Expression Analysis**: Use statistical methods to detect significant expression differences between conditions.
 
-- **Advantages**: scRNA-Seq provides insights into cell-to-cell variability, enabling the discovery of subpopulations of cells and revealing cellular diversity.
-- **Limitations**: scRNA-Seq is more technically challenging and costly than bulk RNA-Seq, and it requires more complex data processing and analysis to account for the higher levels of technical noise and sparsity in the data.
+> [!IMPORTANT]
+>  RNA-Seq is used not only to identify genes with expression changes across conditions.
+>- **Transcript Isoform Analysis**: Study different transcript variants.
+>- **Novel Transcript Discovery**: Identify previously unannotated transcripts.
+>- **RNA Modification Analysis**: Explore chemical modifications on RNA molecules.
 
-### When to Use Each Approach
-- Use **bulk RNA-Seq** when you need a general view of gene expression across a tissue or condition and do not require single-cell resolution.
-- Use **single-cell RNA-Seq** when understanding cellular diversity, identifying subpopulations, or exploring cell-specific transcriptional profiles are key research goals.
 
 > [!NOTE]
->Know Your Data Type: Single-Cell vs. Bulk RNA-Seq
->- **Bulk RNA-Seq** captures the **average gene expression** across a population of cells, providing a single measurement per gene for the entire sample. This approach is cost-effective for studying whole tissues or cell populations but cannot resolve differences between individual cells. 
->- **Single-cell RNA-Seq** captures gene expression at the **individual cell level**, allowing us to detect cellular diversity and subpopulations within a sample.
+>**Know Your Data Type: Single-Cell vs. Bulk RNA-Seq**
+>- **Bulk RNA-Seq** captures the **average gene expression** across a population of cells, providing a single measurement per gene for the entire sample. This approach is cost-effective for studying whole tissues or cell populations but cannot resolve differences between individual cells.
+>
+>  :x: Single-cell resolution  
+>  :white_check_mark:General view of gene expression across tissue or condition
+>
+>- **Single-cell RNA-Seq**(scRNA-Seq) captures gene expression at the **individual cell level**, allowing us to detect cellular diversity and subpopulations within a sample, understanding cellular diversity, identifying subpopulations, or exploring cell-specific transcriptional profiles are key research goals.
+>
 >For this workshop, we will focus on **single-cell RNA-Seq** data analysis. For more information on bulk RNA-Seq analysis, consider reviewing [this reference on bulk RNA-Seq methodologies and applications](https://doi.org/10.1016/j.cell.2018.10.031).
 
 
