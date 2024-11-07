@@ -3,6 +3,10 @@
 
 **RNA sequencing (RNA-Seq)** is a high-throughput sequencing technique that captures a snapshot of gene expression by reading and quantifying mRNA molecules present in a sample. By sequencing the RNA content of cells or tissues, we can determine which genes are active and at what levels. RNA-Seq provides a global view of transcriptional activity, allowing us to measure gene expression comprehensively across the genome.
 
+![RNA-Seq Analysis](https://upload.wikimedia.org/wikipedia/commons/8/88/RNA-seq.jpg)
+<span style="font-size: 0.3em;"> Image credit CC [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RNA-seq.jpg) </span>
+
+
 ## Why Use RNA-Seq?
 
 RNA-Seq is widely used in research for several reasons:
