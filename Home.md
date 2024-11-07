@@ -40,7 +40,13 @@ Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifical
 
 The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
 
- 
+***
+>[!CAUTION]
+>- This is **not** an introductory R class.
+>- This is **not** a statistics course.
+>- This is **not** a comprehensive RNA-seq theory/practice course. See [Resources](#resources) for more background.
+>- This workshop **does not** cover upstream pre-processing. 
+>- Our starting point is a count matrix: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
 ### Agenda
 1. :dna: [**Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
    Overview of RNA-seq technology, data structure, and objectives.
@@ -55,13 +61,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
    Practical tips for visualizing and interpreting differential expression results.
 
 
-***
->[!CAUTION]
->- This is **not** an introductory R class.
->- This is **not** a statistics course.
->- This is **not** a comprehensive RNA-seq theory/practice course. 
->- This workshop **does not** cover upstream pre-processing. 
->- Our starting point is a count matrix: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
+
 
 ***
 
