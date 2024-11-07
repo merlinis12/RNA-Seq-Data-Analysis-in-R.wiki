@@ -55,7 +55,6 @@ RNA-seq](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
 - [DESeq2 package](https://bioconductor.org/packages/release/bioc/html/DESeq2.html)
 - [limma package](https://bioconductor.org/packages/release/bioc/html/limma.html)
 - [edgeR package](https://bioconductor.org/packages/release/bioc/html/edgeR.html)
-- [fgsea package for downstream analysis](https://bioconductor.org/packages/release/bioc/html/fgsea.html)
 
 
 
