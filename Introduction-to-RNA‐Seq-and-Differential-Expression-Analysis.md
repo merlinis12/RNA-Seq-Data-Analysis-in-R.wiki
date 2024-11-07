@@ -52,22 +52,6 @@ DGE analysis provides insights into biological mechanisms and can inform various
 - Studying the effects of genetic mutations on gene expression.
 - Characterizing regulatory networks and pathways involved in a biological process.
 
-## Creating a Read Counts Matrix
-
-A **read counts matrix** is the essential starting point for DGE analysis. This matrix contains counts of sequencing reads mapped to each gene across multiple samples. Each row represents a gene, and each column corresponds to a sample. The values in the matrix indicate the number of reads aligning to each gene, providing a measure of expression.
-
-### Why the Counts Matrix is Important
-
-The read counts matrix serves as the foundation for DGE analysis, as it quantifies expression levels that statistical models can use to test for significant differences between conditions. Proper generation of the counts matrix is crucial for accurate results, as it ensures that the data reflects genuine biological variation rather than technical noise.
-
-### Steps to Generate a Counts Matrix
-
-1. **Read Alignment**: Raw sequencing reads are first aligned to a reference genome to identify where each read originated.
-2. **Quantification**: After alignment, the reads are counted for each gene, creating a snapshot of expression levels across samples.
-3. **Quality Control**: Before proceeding to analysis, it's essential to verify the accuracy of read counts through quality checks to avoid biases or artifacts.
-
-RNA-Seq data and DGE analysis offer a powerful toolkit for exploring gene expression patterns across conditions. In the sections that follow, we will dive deeper into the processes and best practices for performing DGE analysis using popular tools like limma, DESeq2, and edgeR.
-
 ---
 
 # Experimental Design Considerations
@@ -87,7 +71,8 @@ Proper experimental design is critical to ensure accurate and meaningful RNA-seq
 
 To accurately detect changes in gene expression due to experimental treatments, RNA-seq requires both **biological and technical replicates**. Biological replicates, representing distinct samples, capture natural biological variation, while technical replicates, produced from the same RNA sample, control for experimental noise.
 
-**Reference for Experimental Design Best Practices**: [Altman and Krzywinski, 2014](https://www.nature.com/articles/nmeth.3178).
+> [!TIP] 
+>**Reference for Experimental Design Best Practices**: [Altman and Krzywinski, 2014](https://www.nature.com/articles/nmeth.3178).
 
 ---
 
@@ -103,23 +88,28 @@ To accurately detect changes in gene expression due to experimental treatments, 
 
 Carefully planning these steps will help ensure that the RNA-seq data reflect true biological changes rather than artifacts from experimental setup or analysis.
 
----
 
-# Recommended Number of Replicates
+> [!TIP]
+>**Recommended Number of Replicates** for reliable results:
+>- **Three biological replicates** for basic differential expression studies.
+>- **Six replicates** to capture a comprehensive profile of a condition's transcriptome.
+>- **Up to twelve replicates** for detecting subtle gene expression changes, especially for low-expression genes.
+>**Reference for Replicate Guidelines**: [Schurch et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010175/).
 
-For reliable results, a general recommendation is:
-- **Three biological replicates** for basic differential expression studies.
-- **Six replicates** to capture a comprehensive profile of a condition's transcriptome.
-- **Up to twelve replicates** for detecting subtle gene expression changes, especially for low-expression genes.
+## Creating a Read Counts Matrix
 
-**Reference for Replicate Guidelines**: [Schurch et al., 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5010175/).
+A **read counts matrix** is the essential starting point for DGE analysis. This matrix contains counts of sequencing reads mapped to each gene across multiple samples. Each row represents a gene, and each column corresponds to a sample. The values in the matrix indicate the number of reads aligning to each gene, providing a measure of expression.
 
----
+### Why the Counts Matrix is Important
 
-# Capturing Variability in RNA-Seq Experiments
+The read counts matrix serves as the foundation for DGE analysis, as it quantifies expression levels that statistical models can use to test for significant differences between conditions. Proper generation of the counts matrix is crucial for accurate results, as it ensures that the data reflects genuine biological variation rather than technical noise.
 
-Adequate replication helps capture expression variability and identify outliers. Replicates ensure that observed gene expression changes are representative and not specific to a particular sample or experimental condition. Outliers should only be removed if valid technical or biological reasons justify their exclusion.
+### Steps to Generate a Counts Matrix
 
-For a more detailed overview of best practices in RNA-Seq experimental design, see [Blainey et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24505364/).
+1. **Read Alignment**: Raw sequencing reads are first aligned to a reference genome to identify where each read originated.
+2. **Quantification**: After alignment, the reads are counted for each gene, creating a snapshot of expression levels across samples.
+3. **Quality Control**: Before proceeding to analysis, it's essential to verify the accuracy of read counts through quality checks to avoid biases or artifacts.
 
----
+RNA-Seq data and DGE analysis offer a powerful toolkit for exploring gene expression patterns across conditions. In the sections that follow, we will dive deeper into the processes and best practices for performing DGE analysis using popular tools like limma, DESeq2, and edgeR.
+
+
