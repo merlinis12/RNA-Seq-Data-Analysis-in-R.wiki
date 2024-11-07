@@ -12,11 +12,9 @@
 ### Overview
 RNA-Seq is a widely used method for analyzing gene expression. This workshop focuses on differential expression analysis using R, guiding participants through essential steps from raw count data to identifying differentially expressed genes.
 
-## Overview
+This tutorial provides a comprehensive **summary of differential gene expression (DGE)** analysis techniques that are broadly applicable across various research scenarios. Specifically, it focuses on workflows using the popular tools **limma**, **DESeq2**, and **edgeR**—three of the most widely adopted packages in RNA-seq analysis.
 
-This tutorial provides a comprehensive summary of differential gene expression (DGE) analysis techniques that are broadly applicable across various research scenarios. Specifically, it focuses on workflows using the popular tools **limma**, **DESeq2**, and **edgeR**—three of the most widely adopted packages in RNA-seq analysis.
-
-While numerous tutorials and workshops on DEA exist, this tutorial aims to deliver a streamlined and practical guide, clarifying the essential steps and decision points in the pipeline. It offers concrete suggestions and best practices to help users navigate the complexities of DGE analysis with confidence. Additionally, the tutorial provides curated resources, sample code, and highlights critical aspects of DEA, from data preparation and normalization to model selection and result interpretation.
+While numerous tutorials and workshops on DGE exist, this tutorial aims to deliver a **practical guide**, clarifying the **essential steps** and **decision points** in the pipeline. It offers concrete suggestions and best practices to help users navigate the complexities of DGE analysis with confidence. Additionally, the tutorial provides curated resources, sample code, and highlights critical aspects of DGE, from data preparation and normalization to model selection and result interpretation.
 
 Whether you're new to DGE or seeking to refine your analysis skills, this tutorial is designed to equip you with the foundational knowledge and tools to perform reliable and reproducible differential expression analysis in your own research.
 
