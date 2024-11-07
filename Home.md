@@ -56,6 +56,14 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 
 
 ***
+>[!CAUTION]
+>- This is **not** an introductory R class.
+>- This is **not** a statistics course.
+>- This is **not** a comprehensive RNA-seq theory/practice course. 
+>- This workshop **does not** cover upstream pre-processing. 
+>- Our starting point is a count matrix: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
+
+***
 
 
 # Resources
