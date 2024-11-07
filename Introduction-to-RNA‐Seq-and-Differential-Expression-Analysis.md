@@ -52,9 +52,8 @@ DGE analysis provides insights into biological mechanisms and can inform various
 - Studying the effects of genetic mutations on gene expression.
 - Characterizing regulatory networks and pathways involved in a biological process.
 
----
 
-# Experimental Design Considerations
+## Experimental Design Considerations
 
 Proper experimental design is critical to ensure accurate and meaningful RNA-seq results.
 
@@ -74,9 +73,8 @@ To accurately detect changes in gene expression due to experimental treatments, 
 > [!TIP] 
 >**Reference for Experimental Design Best Practices**: [Altman and Krzywinski, 2014](https://www.nature.com/articles/nmeth.3178).
 
----
 
-# Key Steps for Reducing Bias in RNA-Seq Experiments
+## Key Steps for Reducing Bias in RNA-Seq Experiments
 
 **1. Identify Research Objectives**: Define the biological question driving the study.
 
