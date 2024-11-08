@@ -77,7 +77,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 - [RNA-seq and Differential Expression Analysis Using DESeq2](https://github.com/ua-datalab/Bioinformatics/wiki/Differential-Expression-Analysis)
 - [Single-cell RNA-seq Analysis Tutorial](https://www.sc-best-practices.org/introduction/prior_art.html)
 - [Introduction to differential gene expression analysis using RNA-seq](http://www.bea.ki.se/documents/Intro2RNAseq.pdf)
-- [Bioinformagician](https://www.youtube.com/@Bioinformagician): short YT for Bioinformatics 101
+- [Bioinformagician](https://www.youtube.com/@Bioinformagician): short YT videos for Bioinformatics 101
 
 ***
 
