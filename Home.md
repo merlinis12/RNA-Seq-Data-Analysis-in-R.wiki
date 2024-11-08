@@ -18,6 +18,12 @@ While numerous [tutorials and workshops](#resources) on DGE exist, this tutorial
 
 Whether you're new to DGE or seeking to refine your analysis skills, this tutorial is designed to equip you with the foundational knowledge and tools to perform reliable and reproducible differential expression analysis in your own research.
 
+>[!CAUTION]
+>- This is **not** an introductory R class.
+>- This is **not** a statistics course.
+>- This is **not** a comprehensive RNA-seq theory/practice course. See [Resources](#resources) for more background.
+>- This workshop **does not** cover upstream pre-processing. 
+>- Our starting point is a **read count matrix**: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
 
 ### Objectives
 - Understand the basics of RNA-seq data analysis
@@ -33,12 +39,7 @@ Whether you're new to DGE or seeking to refine your analysis skills, this tutori
 - Install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
 
 ***
->[!CAUTION]
->- This is **not** an introductory R class.
->- This is **not** a statistics course.
->- This is **not** a comprehensive RNA-seq theory/practice course. See [Resources](#resources) for more background.
->- This workshop **does not** cover upstream pre-processing. 
->- Our starting point is a **read count matrix**: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
+
 
 ### Agenda
 1. :dna: [**Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
