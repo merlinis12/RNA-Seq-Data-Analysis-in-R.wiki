@@ -21,24 +21,16 @@ Whether you're new to DGE or seeking to refine your analysis skills, this tutori
 
 ### Objectives
 - Understand the basics of RNA-seq data analysis
-- Perform normalization, model fitting, and hypothesis testing
-- Identify differentially expressed genes
-- Interpret and visualize results
-
 - Summarize key principles and steps in DGE analysis that are applicable across diverse research contexts.
 - Provide a focused overview of three commonly used DGE tools: **limma**, **DESeq2**, and **edgeR**.
 - Clarify the DGE pipeline with step-by-step guidance and decision-making tips.
-- Supply curated materials and example code to support learning and hands-on practice.
+- Interpret and visualize results
+- Supply materials and example code to support learning and hands-on practice.
 
 
 ### Prerequisites
 - Basic knowledge of R and RStudio
 - Install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
-
-***
-Welcome, everyone! Today, we'll be diving into RNA-Seq data analysis, specifically looking at differential gene expression analysis using R. RNA sequencing, or RNA-seq, is a powerful technique that allows us to study gene expression at a depth and resolution far beyond what we could achieve before. It has transformed our ability to understand how genes are expressed under various conditions, whether in healthy tissue versus disease, different time points, or across various experimental treatments. Throughout this session, we'll go from raw sequencing counts to identifying differentially expressed genes, covering the essential steps and statistical methods along the way.
-
-The goal of today’s workshop is to equip you with the knowledge to process, analyze, and interpret RNA-seq data. We’ll also cover practical tips and hands-on R code, so by the end, you’ll have both the foundational understanding and some practical tools you can use in your own projects.
 
 ***
 >[!CAUTION]
@@ -47,6 +39,7 @@ The goal of today’s workshop is to equip you with the knowledge to process, an
 >- This is **not** a comprehensive RNA-seq theory/practice course. See [Resources](#resources) for more background.
 >- This workshop **does not** cover upstream pre-processing. 
 >- Our starting point is a **read count matrix**: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
+
 ### Agenda
 1. :dna: [**Introduction to RNA-Seq and Differential Expression**](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/wiki/1.Introduction-to-RNA%E2%80%90Seq-and-Differential-Expression-Analysis)  
    Overview of RNA-seq technology, data structure, and objectives.
