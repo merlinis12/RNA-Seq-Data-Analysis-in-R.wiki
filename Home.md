@@ -25,20 +25,18 @@ Whether you're new to DGE or seeking to refine your analysis skills, this tutori
 >- This workshop **does not** cover upstream pre-processing. 
 >- Our starting point is a **read count matrix**: each cell indicates the number of reads originating from a particular gene (in rows) for each sample (in columns).
 
-### Objectives
-- Understand the basics of RNA-seq data analysis
-- Summarize key principles and steps in DGE analysis that are applicable across diverse research contexts.
-- Provide a focused overview of three commonly used DGE tools: **limma**, **DESeq2**, and **edgeR**.
-- Clarify the DGE pipeline with step-by-step guidance and decision-making tips.
-- Interpret and visualize results
-- Supply materials and example code to support learning and hands-on practice.
-
-
 ### Prerequisites
 - Basic knowledge of R and RStudio
 - Install required R packages listed in [requirements.R](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/requirements.R)
 
-***
+
+### Objectives
+- Understand the basics of RNA-seq data analysis.
+- Summarize key principles and steps in DGE analysis that are applicable across diverse research contexts.
+- Provide a focused overview of three commonly used DGE tools: **limma**, **DESeq2**, and **edgeR**.
+- Clarify the DGE pipeline with step-by-step guidance and decision-making tips.
+- Interpret and visualize results.
+- Supply materials and example code to support learning and hands-on practice.
 
 
 ### Agenda
