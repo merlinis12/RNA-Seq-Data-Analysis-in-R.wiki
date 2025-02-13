@@ -2,7 +2,7 @@
 ![](https://github.com/merlinis12/RNA-Seq-Data-Analysis-in-R/blob/main/images/img_cover.jpg?raw=true)
 
 > [!IMPORTANT]
-> **Date:** November 12th  
+> **Date:** Febraury 13th  
 > **Instructor:** [Simona Merlini](https://merlinis12.github.io/merlinisimona.github.io/)  
 > **Level:** Basic/Intermediate  
 > **Requirements:** R, RStudio ([download link](https://rstudio-education.github.io/hopr/starting.html))  
